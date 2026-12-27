@@ -49,7 +49,7 @@ it can't update itself, and Settings > About says to move it to Applications.
 MCode updates itself from this page. Settings > About has "Check for updates" and "Check automatically" (on by
 default): a few seconds after launch and then every 4 hours, MCode reads the update file of the newest release
 (`latest.yml` on Windows, `latest-mac.yml` on the Mac). When there is a newer version, a pop-up offers Download;
-nothing downloads by itself. Then "Restart to update" installs it.
+nothing downloads by itself. Then "Restart to update" installs it, and so does quitting MCode, unless chats keep running.
 
 - **Windows:** the download is checked against the SHA-512 in `latest.yml` before it is installed.
 - **macOS:** the update is the `.zip`, and the system installs it only if it is signed by the same developer.
